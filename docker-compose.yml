@@ -1,0 +1,40 @@
+services:
+  db:
+    image: postgres:14-alpine #using a lightweight postgres image
+    container_name: DA_db
+    restart : always
+    environment:
+       POSTGRES_USER: user
+       POSTGRES_PASSWORD: password
+       POSTGRES_DB: datingapp_db
+    ports:
+      - "5432:5432"  #Expose postgres locally
+    volumes:
+      - postgres_data:/var/lib/postgressql/data/
+
+  redis:
+    image: redis:6-alpine #using a lightweiight opostgres image
+    container_name: DA_redis
+    ports:
+      - "6379:6379"  #Expose redis locally
+
+  api:
+    build:
+      context: ./backend  #use the dockerfile in the backend folder
+    container_name: DA_api
+    restart: always
+    ports:
+      - "5000:5000"
+    environment:
+      NODE_ENV: development
+      DATABASE_URL: postgres://user:password@db:5432/datingapp_db
+      REDIS_HOST: 'redis'
+    depends_on:
+      - db
+      - redis
+    volumes:
+        - ./backend:/app #mount the local code for live development
+        - /app/node_modules
+
+volumes:
+  postgres_data: 

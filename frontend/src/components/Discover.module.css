@@ -1,0 +1,1285 @@
+/* Container and Layout */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.loadingCard {
+  text-align: center;
+  padding: 60px 20px;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.loadingIcon {
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+.loadingText {
+  font-size: 18px;
+  color: #4A90E2;
+  font-weight: 600;
+}
+
+/* Visitor Badge */
+.visitorBadge {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  background: linear-gradient(135deg, #4A90E2, #E91E63);
+  color: white;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 700;
+  box-shadow: 0 4px 12px rgba(74, 144, 226, 0.3);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.visitorIcon {
+  font-size: 16px;
+}
+
+.visitorSeparator {
+  margin: 0 4px;
+  opacity: 0.7;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.title {
+  background: linear-gradient(135deg, #4A90E2, #E91E63);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-weight: 700;
+  font-size: 28px;
+  margin: 0;
+}
+
+.headerActions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+/* Buttons */
+.refreshButton {
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: 1px solid #4A90E2;
+  background: white;
+  color: #4A90E2;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.refreshButton:hover {
+  background: #4A90E2;
+  color: white;
+}
+
+.viewModeToggle {
+  display: flex;
+  gap: 8px;
+  background: #f7fafc;
+  padding: 4px;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+}
+
+.viewToggleButton {
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: none;
+  background: transparent;
+  color: #4a5568;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.viewToggleButton.active {
+  background: linear-gradient(135deg, #4A90E2, #E91E63);
+  color: white;
+}
+
+/* Gender Tabs */
+.genderTabsContainer {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.genderTabsLabel {
+  width: 100%;
+  font-size: 14px;
+  font-weight: 600;
+  color: #4a5568;
+  margin-bottom: 8px;
+}
+
+.genderTab {
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+  background: white;
+  color: #4a5568;
+  font-weight: 500;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.3s;
+}
+
+.genderTab.active {
+  font-weight: 600;
+  border-width: 2px;
+}
+
+.genderTab.blue.active {
+  border-color: #4A90E2;
+  background: linear-gradient(135deg, rgba(74, 144, 226, 0.1), rgba(74, 144, 226, 0.05));
+  color: #4A90E2;
+}
+
+.genderTab.pink.active {
+  border-color: #E91E63;
+  background: linear-gradient(135deg, rgba(233, 30, 99, 0.1), rgba(233, 30, 99, 0.05));
+  color: #E91E63;
+}
+
+.genderTab.purple.active {
+  border-color: #9C27B0;
+  background: linear-gradient(135deg, rgba(156, 39, 176, 0.1), rgba(156, 39, 176, 0.05));
+  color: #9C27B0;
+}
+
+/* Age Filter */
+.ageFilterCard {
+  margin-bottom: 20px;
+  padding: 12px 16px;
+  background: linear-gradient(135deg, rgba(74, 144, 226, 0.05), rgba(233, 30, 99, 0.05));
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.ageFilterControls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.ageFilterLabel {
+  font-size: 14px;
+  font-weight: 600;
+  color: #4a5568;
+}
+
+.agePresetButton {
+  padding: 4px 10px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  background: white;
+  color: #718096;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.agePresetButton.active {
+  border: 2px solid #4A90E2;
+  background: #4A90E2;
+  color: white;
+}
+
+.ageInputGroup {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: auto;
+}
+
+.ageInput {
+  width: 50px;
+  padding: 4px 6px;
+  border-radius: 6px;
+  border: 1px solid #e2e8f0;
+  font-size: 13px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.ageSeparator {
+  color: #718096;
+  font-size: 14px;
+}
+
+.ageResetButton {
+  padding: 4px 8px;
+  border-radius: 6px;
+  border: 1px solid #e2e8f0;
+  background: white;
+  color: #718096;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.ageSlider {
+  margin-top: 10px;
+  position: relative;
+  height: 6px;
+  border-radius: 3px;
+}
+
+.ageSliderInput {
+  position: absolute;
+  width: 100%;
+  height: 6px;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.ageSliderInput:first-child {
+  z-index: 2;
+}
+
+.ageSliderInput:last-child {
+  z-index: 1;
+}
+
+/* Main Tabs */
+.mainTabs {
+  display: flex;
+  gap: 0;
+  margin-bottom: 16px;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+}
+
+.mainTab {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  background: white;
+  color: #718096;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.mainTab:not(:first-child) {
+  border-left: 1px solid #e2e8f0;
+}
+
+.mainTab.active {
+  background: linear-gradient(135deg, #4A90E2, #5BA3F5);
+  color: white;
+}
+
+/* Error and Empty States */
+.errorCard {
+  background: linear-gradient(135deg, rgba(239, 68, 68, 0.1), rgba(220, 38, 38, 0.05));
+  border: 2px solid rgba(239, 68, 68, 0.3);
+  padding: 20px;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.errorTitle {
+  color: #dc2626;
+  font-weight: 600;
+  margin-bottom: 8px;
+  font-size: 16px;
+}
+
+.errorMessage {
+  color: #4a5568;
+  font-size: 14px;
+}
+
+.retryButton {
+  margin-top: 12px;
+}
+
+.emptyCard {
+  background: linear-gradient(135deg, rgba(74, 144, 226, 0.1), rgba(233, 30, 99, 0.1));
+  border: 2px solid rgba(74, 144, 226, 0.3);
+  padding: 40px;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.emptyTitle {
+  font-size: 24px;
+  margin-bottom: 16px;
+  background: linear-gradient(135deg, #4A90E2, #E91E63);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.emptyMessage {
+  color: #4a5568;
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+
+.emptySubtext {
+  color: #718096;
+  font-size: 14px;
+}
+
+.noMatchesCard {
+  padding: 40px;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  background: rgba(255, 255, 255, 0.95);
+}
+
+.noMatchesIcon {
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+.noMatchesTitle {
+  font-size: 20px;
+  color: #4a5568;
+  margin-bottom: 12px;
+}
+
+.noMatchesMessage {
+  color: #718096;
+  margin-bottom: 16px;
+}
+
+.matchCount {
+  color: #718096;
+  margin-bottom: 12px;
+  font-size: 13px;
+}
+
+/* Match Grid */
+.matchGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.matchCard {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  padding: 0;
+}
+
+.matchCard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+}
+
+.matchImageContainer {
+  position: relative;
+}
+
+.matchImage {
+  height: 180px;
+  object-fit: cover;
+  width: 100%;
+  border-radius: 8px 8px 0 0;
+}
+
+.likeOverlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  pointer-events: none;
+  border-radius: 8px 8px 0 0;
+}
+
+.flagOverlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  pointer-events: none;
+  border-radius: 8px 8px 0 0;
+  z-index: 1;
+}
+
+.flagBadge {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  background: rgba(220, 38, 38, 0.95);
+  color: white;
+  padding: 2px 8px;
+  border-radius: 8px;
+  font-size: 10px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  z-index: 2;
+}
+
+.likeBadge {
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  background: rgba(233, 30, 99, 0.95);
+  color: white;
+  padding: 2px 8px;
+  border-radius: 8px;
+  font-size: 10px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  z-index: 2;
+}
+
+.matchInfo {
+  padding: 10px;
+}
+
+.matchName {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.matchLocation {
+  color: #718096;
+  margin-bottom: 4px;
+  font-size: 11px;
+}
+
+.matchBio {
+  font-size: 12px;
+  color: #4a5568;
+  margin-bottom: 6px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  line-height: 1.3;
+}
+
+.matchInterests {
+  margin-bottom: 6px;
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.interestTag {
+  background: linear-gradient(135deg, #E3F2FD, #FCE4EC);
+  padding: 2px 6px;
+  border-radius: 8px;
+  font-size: 10px;
+  color: #4A90E2;
+  font-weight: 600;
+}
+
+.interestMore {
+  font-size: 10px;
+  color: #718096;
+}
+
+.matchActions {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+/* Action Buttons */
+.actionButton {
+  flex: 1;
+  min-width: 60px;
+  background: white;
+  font-weight: 600;
+  border: 1.5px solid;
+  font-size: 11px;
+  padding: 6px 8px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.messageButton {
+  color: #10B981;
+  border-color: #10B981;
+}
+
+.messageButton:hover {
+  background: #10B981;
+  color: white;
+}
+
+.friendButton {
+  color: #4A90E2;
+  border-color: #4A90E2;
+}
+
+.friendButton:hover {
+  background: #4A90E2;
+  color: white;
+}
+
+.friendButton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.likeButton {
+  color: #E91E63;
+  border-color: #E91E63;
+}
+
+.likeButton:hover {
+  background: #E91E63;
+  color: white;
+}
+
+.flagButton {
+  background: white;
+  color: #dc2626;
+  border-color: #dc2626;
+  font-weight: 600;
+  padding: 6px 8px;
+  font-size: 11px;
+}
+
+.flagButton:hover {
+  background: #dc2626;
+  color: white;
+}
+
+/* List View */
+.matchList {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.matchListItem {
+  padding: 8px 12px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  transition: all 0.3s;
+  border: 1px solid #e2e8f0;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.matchListItem:hover {
+  background: linear-gradient(135deg, rgba(74, 144, 226, 0.05), rgba(233, 30, 99, 0.05));
+  border-color: #4A90E2;
+}
+
+.matchListImage {
+  width: 45px;
+  height: 45px;
+  border-radius: 6px;
+  object-fit: cover;
+  border: 1px solid #e2e8f0;
+}
+
+.matchListInfo {
+  flex: 1;
+  min-width: 0;
+}
+
+.matchListHeader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 2px;
+  flex-wrap: wrap;
+}
+
+.matchListName {
+  font-size: 13px;
+  font-weight: 600;
+  color: #2d3748;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.matchListLocation {
+  font-size: 11px;
+  color: #718096;
+}
+
+.flaggedLabel {
+  font-size: 10px;
+  background: rgba(220, 38, 38, 0.1);
+  color: #dc2626;
+  padding: 2px 6px;
+  border-radius: 8px;
+  font-weight: 700;
+}
+
+.matchListBio {
+  font-size: 12px;
+  color: #718096;
+  margin: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.matchListActions {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+}
+
+.listActionButton {
+  padding: 6px 10px;
+  font-size: 16px;
+  white-space: nowrap;
+  background: white;
+  font-weight: 700;
+  border: 2px solid;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.listActionButton.message {
+  color: #10B981;
+  border-color: #10B981;
+}
+
+.listActionButton.message:hover {
+  background: #10B981;
+  color: white;
+}
+
+.listActionButton.friend {
+  color: #4A90E2;
+  border-color: #4A90E2;
+}
+
+.listActionButton.friend:hover {
+  background: #4A90E2;
+  color: white;
+}
+
+.listActionButton.like {
+  color: #E91E63;
+  border-color: #E91E63;
+}
+
+.listActionButton.like:hover {
+  background: #E91E63;
+  color: white;
+}
+
+.listActionButton.flag {
+  color: #dc2626;
+  border-color: #dc2626;
+}
+
+.listActionButton.flag:hover {
+  background: #dc2626;
+  color: white;
+}
+
+/* Inbox */
+.inboxContainer {
+  display: flex;
+  gap: 20px;
+  height: calc(100vh - 250px);
+}
+
+.conversationsList {
+  width: 320px;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e2e8f0;
+}
+
+.conversationsHeader {
+  padding: 12px 16px;
+  border-bottom: 1px solid #e2e8f0;
+  background: #f7fafc;
+  font-weight: 600;
+  font-size: 14px;
+  color: #2d3748;
+}
+
+.conversationsScroll {
+  overflow-y: auto;
+  max-height: calc(100vh - 300px);
+}
+
+.emptyConversations {
+  padding: 40px 20px;
+  text-align: center;
+  color: #718096;
+  font-size: 14px;
+}
+
+.conversationItem {
+  padding: 12px 16px;
+  border-bottom: 1px solid #f0f0f0;
+  cursor: pointer;
+  background: white;
+  transition: background 0.2s;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.conversationItem.active {
+  background: #E3F2FD;
+}
+
+.conversationItem:hover:not(.active) {
+  background: #f7fafc;
+}
+
+.conversationAvatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #e2e8f0;
+}
+
+.conversationInfo {
+  flex: 1;
+  min-width: 0;
+}
+
+.conversationNameRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.conversationName {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: #2d3748;
+}
+
+.unreadBadge {
+  background: #E91E63;
+  color: white;
+  border-radius: 10px;
+  padding: 2px 6px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.lastMessage {
+  margin: 4px 0 0 0;
+  font-size: 12px;
+  color: #718096;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.messageTime {
+  margin: 2px 0 0 0;
+  font-size: 11px;
+  color: #a0aec0;
+}
+
+.chatWindow {
+  flex: 1;
+  background: white;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+}
+
+.chatHeader {
+  padding: 12px 16px;
+  border-bottom: 1px solid #e2e8f0;
+  background: #f7fafc;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.chatAvatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #4A90E2;
+}
+
+.chatName {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+  color: #2d3748;
+}
+
+.typingIndicator {
+  margin: 2px 0 0 0;
+  font-size: 12px;
+  color: #4A90E2;
+  font-style: italic;
+}
+
+.messagesContainer {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px;
+  background: #f7fafc;
+}
+
+.messageRow {
+  display: flex;
+  margin-bottom: 8px;
+}
+
+.messageRow.sender {
+  justify-content: flex-end;
+}
+
+.messageRow.receiver {
+  justify-content: flex-start;
+}
+
+.messageBubble {
+  max-width: 70%;
+  padding: 8px 12px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+  font-size: 14px;
+}
+
+.messageBubble.sender {
+  border-radius: 12px 12px 2px 12px;
+  background: #4A90E2;
+  color: white;
+}
+
+.messageBubble.receiver {
+  border-radius: 12px 12px 12px 2px;
+  background: white;
+  color: #2d3748;
+}
+
+.messageText {
+  margin: 0;
+  word-break: break-word;
+}
+
+.messageFooter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 4px;
+  gap: 8px;
+}
+
+.messageTimestamp {
+  font-size: 10px;
+  opacity: 0.7;
+}
+
+.readReceipt {
+  font-size: 10px;
+  opacity: 0.7;
+}
+
+.messageInputForm {
+  padding: 12px;
+  border-top: 1px solid #e2e8f0;
+  background: white;
+}
+
+.messageInputRow {
+  display: flex;
+  gap: 8px;
+}
+
+.messageInput {
+  flex: 1;
+  margin: 0;
+  padding: 8px 12px;
+  font-size: 14px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+}
+
+.sendButton {
+  padding: 8px 16px;
+  font-size: 14px;
+}
+
+.sendButton:disabled {
+  opacity: 0.5;
+}
+
+.emptyChat {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: #718096;
+}
+
+.emptyChatContent {
+  text-align: center;
+}
+
+.emptyChatIcon {
+  font-size: 48px;
+  margin-bottom: 12px;
+}
+
+.emptyChatTitle {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.emptyChatText {
+  font-size: 14px;
+}
+
+/* Friends Tab */
+.friendsContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.friendsSection {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e2e8f0;
+}
+
+.friendsSectionHeader {
+  font-size: 18px;
+  font-weight: 700;
+  color: #2d3748;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.requestCard {
+  padding: 16px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: rgba(255, 255, 255, 0.95);
+  transition: all 0.3s;
+}
+
+.requestCard:hover {
+  background: linear-gradient(135deg, rgba(74, 144, 226, 0.05), rgba(233, 30, 99, 0.05));
+  border-color: #4A90E2;
+}
+
+.requestAvatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #e2e8f0;
+}
+
+.requestInfo {
+  flex: 1;
+  min-width: 0;
+}
+
+.requestName {
+  font-size: 16px;
+  font-weight: 600;
+  color: #2d3748;
+  margin-bottom: 4px;
+}
+
+.requestMeta {
+  font-size: 13px;
+  color: #718096;
+  margin-bottom: 8px;
+}
+
+.requestMessage {
+  font-size: 14px;
+  color: #4a5568;
+  font-style: italic;
+  background: #f7fafc;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border-left: 3px solid #4A90E2;
+}
+
+.requestActions {
+  display: flex;
+  gap: 8px;
+}
+
+.acceptButton {
+  padding: 8px 16px;
+  background: white;
+  color: #10B981;
+  border: 2px solid #10B981;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.acceptButton:hover {
+  background: #10B981;
+  color: white;
+}
+
+.rejectButton {
+  padding: 8px 16px;
+  background: white;
+  color: #dc2626;
+  border: 2px solid #dc2626;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.rejectButton:hover {
+  background: #dc2626;
+  color: white;
+}
+
+.cancelButton {
+  padding: 8px 16px;
+  background: white;
+  color: #718096;
+  border: 2px solid #718096;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.cancelButton:hover {
+  background: #718096;
+  color: white;
+}
+
+.friendCard {
+  padding: 16px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: rgba(255, 255, 255, 0.95);
+  transition: all 0.3s;
+}
+
+.friendCard:hover {
+  background: linear-gradient(135deg, rgba(74, 144, 226, 0.05), rgba(233, 30, 99, 0.05));
+  border-color: #4A90E2;
+}
+
+.friendAvatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #4A90E2;
+}
+
+.friendInfo {
+  flex: 1;
+  min-width: 0;
+}
+
+.friendName {
+  font-size: 16px;
+  font-weight: 600;
+  color: #2d3748;
+  margin-bottom: 4px;
+}
+
+.friendMeta {
+  font-size: 13px;
+  color: #718096;
+}
+
+.friendActions {
+  display: flex;
+  gap: 8px;
+}
+
+.viewProfileButton {
+  padding: 8px 16px;
+  background: white;
+  color: #4A90E2;
+  border: 2px solid #4A90E2;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.viewProfileButton:hover {
+  background: #4A90E2;
+  color: white;
+}
+
+.removeFriendButton {
+  padding: 8px 16px;
+  background: white;
+  color: #dc2626;
+  border: 2px solid #dc2626;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.removeFriendButton:hover {
+  background: #dc2626;
+  color: white;
+}
+
+.emptyFriends {
+  text-align: center;
+  padding: 40px 20px;
+  color: #718096;
+}
+
+.emptyFriendsIcon {
+  font-size: 48px;
+  margin-bottom: 12px;
+}
+
+.emptyFriendsTitle {
+  font-size: 18px;
+  font-weight: 600;
+  color: #4a5568;
+  margin-bottom: 8px;
+}
+
+.emptyFriendsText {
+  font-size: 14px;
+}
+
+.guestBanner {
+  background: linear-gradient(135deg, rgba(74, 144, 226, 0.1), rgba(233, 30, 99, 0.1));
+  border: 2px solid rgba(74, 144, 226, 0.3);
+  border-radius: 12px;
+  padding: 30px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.guestBannerIcon {
+  font-size: 64px;
+  margin-bottom: 16px;
+}
+
+.guestBannerTitle {
+  font-size: 24px;
+  font-weight: 700;
+  background: linear-gradient(135deg, #4A90E2, #E91E63);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 12px;
+}
+
+.guestBannerText {
+  font-size: 16px;
+  color: #4a5568;
+  margin-bottom: 20px;
+}
+
+.signupButton {
+  padding: 12px 32px;
+  background: linear-gradient(135deg, #4A90E2, #E91E63);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s;
+  box-shadow: 0 4px 12px rgba(74, 144, 226, 0.3);
+}
+
+.signupButton:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(74, 144, 226, 0.4);
+}
