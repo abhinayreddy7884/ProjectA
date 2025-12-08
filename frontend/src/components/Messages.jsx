@@ -315,7 +315,7 @@ export default function Messages() {
                 >
                   <img
                     src={conv.other_user_picture || getDefaultProfilePicture(conv.other_user_gender)}
-                    alt={conv.other_user_name}
+                    alt={`Conversation with ${conv.other_user_name} - ${conv.unread_count > 0 ? conv.unread_count + ' unread messages' : 'no new messages'}`}
                     style={{ 
                       width: '50px', 
                       height: '50px', 
@@ -392,7 +392,7 @@ export default function Messages() {
               }}>
                 <img
                   src={selectedConversation.other_user_picture || getDefaultProfilePicture(selectedConversation.other_user_gender)}
-                  alt={selectedConversation.other_user_name}
+                  alt={`Active conversation with ${selectedConversation.other_user_name}`}
                   style={{ 
                     width: '45px', 
                     height: '45px', 

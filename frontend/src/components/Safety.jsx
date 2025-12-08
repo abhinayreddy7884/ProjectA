@@ -240,7 +240,7 @@ export default function Safety() {
                   <div style={{ display: 'flex', alignItems: 'center', gap: '16px' }}>
                     <img 
                       src={user.profile_picture || getDefaultProfilePicture(user.gender)} 
-                      alt={user.name}
+                      alt={`Blocked user ${user.name} - blocked on ${new Date(user.blocked_at).toLocaleDateString()}`}
                       style={{ width: '50px', height: '50px', borderRadius: '50%' }}
                     />
                     <div>

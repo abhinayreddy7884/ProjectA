@@ -868,7 +868,7 @@ export default function Discover() {
                   <div style={{ position: 'relative' }}>
                     <img 
                       src={match.profile_picture || getDefaultProfilePicture(match.gender)} 
-                      alt={match.name}
+                      alt={`Profile picture of ${match.name}, ${match.age} year old ${match.gender} from ${match.location || 'unknown location'}`}
                       className="match-image"
                       style={{ height: '180px', objectFit: 'cover', width: '100%', borderRadius: '8px 8px 0 0' }}
                     />
@@ -1154,7 +1154,7 @@ export default function Discover() {
                 >
                   <img 
                     src={match.profile_picture || getDefaultProfilePicture(match.gender)} 
-                    alt={match.name}
+                    alt={`${match.name}'s profile picture`}
                     style={{
                       width: '45px',
                       height: '45px',
@@ -1462,7 +1462,7 @@ export default function Discover() {
                       <img
                         onClick={() => setSelectedConversation(conv)}
                         src={conv.other_user_picture || getDefaultProfilePicture(conv.other_user_gender)}
-                        alt={conv.other_user_name}
+                        alt={`${conv.other_user_name}'s profile picture - ${conv.unread_count > 0 ? conv.unread_count + ' unread messages' : 'no new messages'}`}
                         style={{ 
                           width: '40px', 
                           height: '40px', 
@@ -1567,7 +1567,7 @@ export default function Discover() {
                 }}>
                   <img
                     src={selectedConversation.other_user_picture || getDefaultProfilePicture(selectedConversation.other_user_gender)}
-                    alt={selectedConversation.other_user_name}
+                    alt={`Chatting with ${selectedConversation.other_user_name}`}
                     style={{ 
                       width: '36px', 
                       height: '36px', 
@@ -1778,7 +1778,7 @@ export default function Discover() {
                     <div key={request.id} className={styles.requestCard}>
                       <img
                         src={request.sender_picture || getDefaultProfilePicture(request.sender_gender)}
-                        alt={request.sender_name}
+                        alt={`${request.sender_name}, ${request.sender_age} from ${request.sender_location || 'unknown location'} - friend request`}
                         className={styles.requestAvatar}
                       />
                       <div className={styles.requestInfo}>
@@ -1831,7 +1831,7 @@ export default function Discover() {
                     <div key={request.id} className={styles.requestCard}>
                       <img
                         src={request.receiver_picture || getDefaultProfilePicture(request.receiver_gender)}
-                        alt={request.receiver_name}
+                        alt={`${request.receiver_name}, ${request.receiver_age} from ${request.receiver_location || 'unknown location'} - pending friend request`}
                         className={styles.requestAvatar}
                       />
                       <div className={styles.requestInfo}>
@@ -1878,7 +1878,7 @@ export default function Discover() {
                     <div key={friend.id} className={styles.friendCard}>
                       <img
                         src={friend.profile_picture || getDefaultProfilePicture(friend.gender)}
-                        alt={friend.name}
+                        alt={`${friend.name}, ${friend.age} from ${friend.location || 'unknown location'} - friend`}
                         className={styles.friendAvatar}
                       />
                       <div className={styles.friendInfo}>

@@ -185,7 +185,7 @@ export default function Friends() {
                   <div key={request.id} className="card" style={{ padding: '16px', display: 'flex', alignItems: 'center', gap: '16px' }}>
                     <img 
                       src={request.profile_picture || getDefaultProfilePicture(request.gender)} 
-                      alt={request.name}
+                      alt={`${request.name}, ${request.age} year old ${request.gender} from ${request.location || 'unknown location'} - friend request`}
                       style={{ width: '60px', height: '60px', borderRadius: '50%', objectFit: 'cover', border: '2px solid #e2e8f0' }}
                     />
                     <div style={{ flex: 1 }}>
@@ -238,7 +238,7 @@ export default function Friends() {
                   <div key={friend.friend_id} className="card" style={{ padding: '16px', display: 'flex', alignItems: 'center', gap: '16px' }}>
                     <img 
                       src={friend.profile_picture || getDefaultProfilePicture(friend.gender)} 
-                      alt={friend.name}
+                      alt={`${friend.name}, ${friend.age} year old ${friend.gender} from ${friend.location || 'unknown location'}`}
                       style={{ width: '60px', height: '60px', borderRadius: '50%', objectFit: 'cover', border: '2px solid #e2e8f0' }}
                     />
                     <div style={{ flex: 1 }}>
@@ -286,7 +286,7 @@ export default function Friends() {
                   <div key={request.id} className="card" style={{ padding: '16px', display: 'flex', alignItems: 'center', gap: '16px' }}>
                     <img 
                       src={request.profile_picture || getDefaultProfilePicture(request.gender)} 
-                      alt={request.name}
+                      alt={`${request.name}, ${request.age} year old ${request.gender} from ${request.location || 'unknown location'} - pending friend request`}
                       style={{ width: '60px', height: '60px', borderRadius: '50%', objectFit: 'cover', border: '2px solid #e2e8f0' }}
                     />
                     <div style={{ flex: 1 }}>

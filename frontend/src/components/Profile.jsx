@@ -156,7 +156,7 @@ export default function Profile() {
           <div className="profile-card">
             <img 
               src={profile?.profile_picture || getDefaultProfilePicture(profile?.gender)} 
-              alt={profile?.name}
+              alt={`Your profile picture - ${profile?.name}, ${profile?.age} year old ${profile?.gender} from ${profile?.location || 'unknown location'}`}
               className="profile-image"
             />
             <div style={{ flex: 1 }}>
